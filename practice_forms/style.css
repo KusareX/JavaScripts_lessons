@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(120deg, #b8dff5, #dde7ee, #acefdf);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.box {
+    width: 100%;
+    max-width: 440px;
+    padding: 30px;
+    border: 2px solid #6ec6f0;
+    border-radius: 12px;
+    background: #eef8fd;
+    color: #1a2233;
+    box-shadow: 0 12px 30px rgba(18, 116, 168, 0.14);
+}
+
+.club-tag {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #1a7ab5;
+}
+
+h1 {
+  margin: 10px 0 4px;
+  font-size: 27px;
+  color: #0b4a72;
+}
+
+.desc {
+  color: #5a6a7e;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.input-group {
+  margin-bottom: 14px;
+}
+
+label:not(.agree-label) {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1568a0;
+  margin-bottom: 6px;
+}
+
+input:not([type=checkbox]) {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #6ec6f0;
+  border-radius: 8px;
+  background: #fff;
+  color: #1a2233;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #8fa3b8;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1a7ab5;
+  box-shadow: 0 0 0 3px rgba(24, 116, 174, 0.12);
+}
+
+input:not([type=checkbox]).false {
+  border-color: #de345e;
+}
+
+input:not([type=checkbox]).true {
+  border-color: #1daf8b;
+}
+
+input[type=checkbox] {
+  accent-color: #1b81c0;
+  width: 16px;
+  height: 16px;
+}
+
+input[type=checkbox].false {
+  outline: 2px solid #de345e;
+}
+
+.error-msg {
+  display: block;
+  min-height: 14px;
+  margin-top: 4px;
+  color: #de345e;
+  font-size: 12px;
+}
+
+.agree-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #3d4f63;
+  cursor: pointer;
+}
+
+.send-btn {
+  width: 100%;
+  padding: 13px;
+  border: 0;
+  border-radius: 8px;
+  background: #1a7ab5;
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background: #1568a0;
+}
+
+#status-msg {
+  color: #0f766e;
+  background: #c8f5e6;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 14px;
+}
+
+#status-msg:empty {
+  display: none;
+}   

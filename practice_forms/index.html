@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Chess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="box">
+  <p class="club-tag">BLUE CHESS CLUB</p>
+  <h1>Player request</h1>
+  <p class="desc">Join our club!</p>
+
+  <form id="chess-form" novalidate>
+    <div class="input-group">
+      <label for="player-name">Player name</label>
+      <input id="player-name" type="text" placeholder="John, Kate...">
+      <small id="name-error" class="error-msg"></small>
+    </div>
+
+    <div class="input-group">
+      <label for="player-mail">Email</label>
+      <input id="player-mail" type="email" placeholder="your@email.com...">
+      <small id="mail-error" class="error-msg"></small>
+    </div>
+
+    <div class="input-group">
+      <label for="fav-opening">Favourite chess opening</label>
+      <input id="fav-opening" type="text" placeholder="The Sicilian, The Italian Game...">
+      <small id="opening-error" class="error-msg"></small>
+    </div>
+
+    <div class="input-group">
+      <label for="app-code">Request code</label>
+      <input id="app-code" type="text" placeholder="4 symbols (club's initals + your day of birth)">
+      <small id="code-error" class="error-msg"></small>
+    </div>
+
+    <div class="input-group">
+      <label class="agree-label">
+        <input id="agree-box" type="checkbox">I agree with the club's policy
+      </label>
+      <small id="agree-error" class="error-msg"></small>
+    </div>
+
+    <button class="send-btn" type="submit">Send request</button>
+    <p id="status-msg"></p>
+  </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
